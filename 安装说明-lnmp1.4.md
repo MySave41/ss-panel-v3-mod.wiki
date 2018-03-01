@@ -1,4 +1,4 @@
-**此文档非来自原作者的 wiki**  
+**备份wiki 此文档非来自原作者的 wiki**  
 
 前端使用赵大的魔改版(new_master分支) https://github.com/esdeathlove/ss-panel-v3-mod
 
